@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: shopsphere-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shopsphere
+    username: shopsphere
+    password: shopsphere
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+
+server:
+  port: 8080
